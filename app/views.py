@@ -13,3 +13,5 @@ def table(request):
 def timerfunctions(request):
     return render(request,'timerfunctions.html')
 
+def table2(request):
+    return render(request,'table2.html')

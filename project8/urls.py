@@ -24,5 +24,6 @@ urlpatterns = [
     path('frame/',frame,name='frame'),
     path('table/',table,name='table'),
     path('timerfunctions/',timerfunctions,name='timerfunctions'),
+    path('table2/',table2,name='table2'),
 
 ]
